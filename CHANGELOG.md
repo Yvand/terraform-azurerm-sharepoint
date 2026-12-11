@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## [9.10.0] - 2026-12-11
+
 - Updated `Subscription-Latest` to the December 2026 SharePoint Subscription update (KB5002953).
 - Added task-focused tool allowlists for both update agents, excluding delegation, skills, and unrelated MCP tools.
 - Simplified `sharepoint-update-syncer` to open or reuse a validated update PR using available tools, without requiring a specific publication workflow or changing draft status.
